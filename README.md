@@ -1,1 +1,1 @@
-[Preview_Image](Preview.png)
+![Preview_Image](Preview.png)
